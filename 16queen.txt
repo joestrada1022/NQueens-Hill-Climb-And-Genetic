@@ -1,0 +1,110 @@
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+3
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+1
+. . . . . . . . . Q . . . . . . 
+. . . . . . Q . . . . . . . . . 
+. . . Q . . . . . . . . . . . . 
+. . . . . . . Q . . . . . . . . 
+. . . . . . . . . . . . . . Q . 
+. . . . . . . . . . . Q . . . . 
+. . . . . . . . . . . . . Q . . 
+. . . . . . . . . . . . . . . Q 
+. . . . . Q . . . . . . . . . . 
+. . . . . . . . . . . . Q . . . 
+. . Q . . . . . . . . . . . . . 
+Q . . . . . . . . . . . . . . . 
+. . . . . . . . Q . . . . . . . 
+. . . . Q . . . . . . . . . . . 
+. Q . . . . . . . . . . . . . . 
+. . . . . . . . . . Q . . . . . 
+
+Finished 100 games
+Success Rate: 6.0%
+Average moves:9
+Average search cost: 2400
+Average time taken: 0.7699167ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+3
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+2
+. . . . . . . . . . . . . Q . . 
+. . . . . . Q . . . . . . . . .
+. . . . . . . . . . . . . . Q .
+. . . . . Q . . . . . . . . . .
+. . . . . . . . . . . Q . . . .
+. . . . . . . . . Q . . . . . .
+. . . . . . . . . . . . . . . Q
+. . . . Q . . . . . . . . . . .
+. . Q . . . . . . . . . . . . .
+Q . . . . . . . . . . . . . . .
+. . . . . . . . . . Q . . . . .
+. Q . . . . . . . . . . . . . .
+. . . . . . . Q . . . . . . . .
+. . . . . . . . . . . . Q . . .
+. . . Q . . . . . . . . . . . .
+. . . . . . . . Q . . . . . . .
+
+Finished 100 games
+Success Rate: 30.0%
+Average generations:519
+Average search cost: 25976
+Average time taken: 5.464753ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+3
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+2
+. . . . . . Q . . . . . . . . . 
+. . . . . . . . . . . . Q . . .
+. . . Q . . . . . . . . . . . .
+. . . . . . . Q . . . . . . . .
+Q . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . Q .
+. . . . . . . . . Q . . . . . .
+. Q . . . . . . . . . . . . . .
+. . . . . . . . . . Q . . . . .
+. . Q . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . Q
+. . . . . . . . . . . Q . . . .
+. . . . Q . . . . . . . . . . .
+. . . . . . . . Q . . . . . . .
+. . . . . . . . . . . . . Q . .
+. . . . . Q . . . . . . . . . .
+
+Finished 100 games
+Success Rate: 29.0%
+Average generations:629
+Average search cost: 31498
+Average time taken: 6.059393ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+4
+Exiting...

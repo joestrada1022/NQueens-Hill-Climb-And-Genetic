@@ -1,0 +1,86 @@
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+1
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+1
+. . . Q . . . . 
+Q . . . . . . .
+. . . . Q . . .
+. . . . . . . Q
+. . . . . Q . .
+. . Q . . . . .
+. . . . . . Q .
+. Q . . . . . .
+
+Finished 100 games
+Success Rate: 21.0%
+Average moves:4
+Average search cost: 285
+Average time taken: 0.1296ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+1
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+2
+. . . . Q . . . 
+. . Q . . . . .
+. . . . . . . Q
+. . . Q . . . .
+. . . . . . Q .
+Q . . . . . . .
+. . . . . Q . .
+. Q . . . . . .
+
+Finished 100 games
+Success Rate: 60.0%
+Average generations:179
+Average search cost: 8955
+Average time taken: 1.1819099ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+1
+Select algorithm:
+
+[1] Steepest Hill
+[2] Genetic
+2
+. . . Q . . . . 
+. . . . . . Q .
+. . . . Q . . .
+. . Q . . . . .
+Q . . . . . . .
+. . . . . Q . .
+. . . . . . . Q
+. Q . . . . . .
+
+Finished 100 games
+Success Rate: 61.0%
+Average generations:216
+Average search cost: 10830
+Average time taken: 1.2679392ms
+Select N for N-Queens:
+
+[1] 8 queens
+[2] 12 queens
+[3] 16 queens
+[4] Exit
+4
+Exiting...

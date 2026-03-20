@@ -1,0 +1,6 @@
+# separate folder for project submission
+JoshuaEstrada_4200p2/
+
+bin/
+.vscode/
+*.docx
